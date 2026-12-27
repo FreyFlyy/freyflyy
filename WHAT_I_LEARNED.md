@@ -3,8 +3,9 @@
 **Git switch modifies the working directory**
 
 - **Lesson type**: Hard-way
-- **When**: XX/12/26
+- **When**: 26/12/26
 - **What happened**: Switched branches while having uncommitted/staged changes, causing unexpected file modifications and confusion in the local directory.
+- **Proof**: https://github.com/FreyFlyy/Redoubt/pull/15
 - **Lesson**: Do not work across two branches in the same directory without committing or stashing first. Staged changes (git add) stay in the index and can carry over or block a git switch. Always commit (or git stash / use git worktree) before switching branches.
 
 **Good software is modularized**
