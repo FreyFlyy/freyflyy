@@ -102,6 +102,10 @@ Free, open-source, self-hosted flashcard platform combining rating-based study w
 - **Explainability & Decision Limits:** Investigating global and local interpretability in tree-based models, including SHAP, and evaluating threshold sensitivity under asymmetric loss.
 - **Production-Oriented ML Engineering:** Developing vectorized validation pipelines, probability calibration, and empirical performance evaluation using frequentist confidence intervals.
 
+## What I Learned all this time (and my Mantras)
+
+See here [What I Learned](./WHAT_I_LEARNED.md)
+
 ---
 
 ## Profiles & Contacts
