@@ -25,7 +25,7 @@ I work across the stack, from system configuration and network analysis to appli
 
 ## Technical Stack
 
-**Languages:** Python (proficient), C and SQL (basics)
+**Languages:** Python (proficient), C, Rust (basics) and SQL (basics)
 
 **Systems & Networking:** Linux, Arch Linux, systemd, tshark, TCP/IP
 
