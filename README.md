@@ -6,6 +6,7 @@
 ![Python](https://img.shields.io/badge/Python-3.12+-3776AB?logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-Versioning-F05032?logo=git&logoColor=white)
 [![Sponsor](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa?logo=githubsponsors)](https://github.com/sponsors/FreyFlyy)
+[![Curl Contributor](https://img.shields.io/badge/Curl-Contributor-green?logo=data:image%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDIxIDg1NCI+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDkzNzU0IiBzdHJva2Utd2lkdGg9IjM0IiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNyAxNykiPjxjaXJjbGUgY3g9IjU4IiBjeT0iNTI5IiByPSI1OCIvPjxjaXJjbGUgY3g9IjU4IiBjeT0iMjYzIiByPSI1OCIvPjxwYXRoIHN0cm9rZS13aWR0aD0iMTAwIiBkPSJNNTk2IDEwMSAyMzQgNzIxIi8+PGNpcmNsZSBjeD0iMjEwIiBjeT0iNzYyIiByPSI1OCIvPjxjaXJjbGUgY3g9IjYyMSIgY3k9IjU4IiByPSI1OCIvPjxnIHN0cm9rZT0iIzBmNTY0ZCI+PHBhdGggc3Ryb2tlLXdpZHRoPSIxMDAiIGQ9Ik05MDQgMTAxIDU0MiA3MjEiLz48Y2lyY2xlIGN4PSI1MTgiIGN5PSI3NjIiIHI9IjU4Ii8+PGNpcmNsZSBjeD0iOTI5IiBjeT0iNTgiIHI9IjU4Ii8+PC9nPjwvZz48L3N2Zz4%3D)](https://github.com/curl/curl/pull/24659)
 
 > 💎 **Non ad originem, sed ad qualitatem** *(Don't judge by the origin, judge by its quality)*
 
