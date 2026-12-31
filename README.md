@@ -8,8 +8,6 @@
 [![Sponsor](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa?logo=githubsponsors)](https://github.com/sponsors/FreyFlyy)
 
 > 💎 **Non ad originem, sed ad qualitatem** *(Don't judge by the origin, judge by its quality)*
->
-> 🧑‍⚖️ **Quis es tu, ut te iudicem tribunal mundi?** *(Who are you to appoint yourself judge of the world?)*
 
 
 Student focused on computer science, mathematics, and systems engineering, with hands-on experience developing software, managing Linux systems, analyzing network traffic, and building machine learning pipelines.
