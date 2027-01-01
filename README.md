@@ -26,25 +26,27 @@ I work across the stack, from system configuration and network analysis to appli
 <table>
 <tr>
   <td align="center" valign="center" width="120">
-    <a href="https://github.com/curl/curl/pull/24659" title="curl">
+    <a href="https://github.com/curl/curl" title="curl">
       <img src="https://curl.se/logo/curl-logo.svg" height="64" alt="curl"/>
     </a>
   </td>
   <td align="center" valign="center" width="120">
-    <a href="https://github.com/ossf/cve-bin-tool/pull/7014" title="cve-bin-tool">
+    <a href="https://github.com/ossf/cve-bin-tool" title="cve-bin-tool">
       <img src="https://openssf.org/wp-content/uploads/2024/02/OpenSSF_StagesBadges_sandbox.svg" height="64" alt="cve-bin-tool"/>
-    </a>
-  </td>
-  <td align="center" valign="center" width="120">
-    <a href="https://github.com/FreyFlyy/Redoubt" title="Redoubt">
-      <img src="https://raw.githubusercontent.com/FreyFlyy/Redoubt/main/packaging/redoubt.png" height="64" alt="Redoubt"/>
     </a>
   </td>
 </tr>
 <tr>
   <td align="center" valign="middle" width="120">curl</td>
   <td align="center" valign="middle" width="120">cve-bin-tool</td>
-  <td align="center" valign="middle" width="120">Redoubt</td>
+</tr>
+<tr>
+  <td align="center" valign="middle" width="120">
+    <a href="https://github.com/curl/curl/pull/24659">PR #24659</a>
+  </td>
+  <td align="center" valign="middle" width="120">
+    <a href="https://github.com/ossf/cve-bin-tool/pull/7014">PR #7014</a>
+  </td>
 </tr>
 </table>
 
