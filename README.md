@@ -1,12 +1,18 @@
 
 # Francesco Scolz
 
-[![Arch Linux Supporter](https://img.shields.io/badge/Arch_Linux-Supporter-green?logo=arch-linux&logoColor=1793D1)](https://archlinux.org/donate/)
-![Linux](https://img.shields.io/badge/Platform-Linux-FCC624?logo=linux&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3.12+-3776AB?logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-Versioning-F05032?logo=git&logoColor=white)
-[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa?logo=githubsponsors)](https://github.com/sponsors/FreyFlyy)
-[![Curl Contributor](https://img.shields.io/badge/Curl-Contributor-green?logo=data:image%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDIxIDg1NCI+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDkzNzU0IiBzdHJva2Utd2lkdGg9IjM0IiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNyAxNykiPjxjaXJjbGUgY3g9IjU4IiBjeT0iNTI5IiByPSI1OCIvPjxjaXJjbGUgY3g9IjU4IiBjeT0iMjYzIiByPSI1OCIvPjxwYXRoIHN0cm9rZS13aWR0aD0iMTAwIiBkPSJNNTk2IDEwMSAyMzQgNzIxIi8+PGNpcmNsZSBjeD0iMjEwIiBjeT0iNzYyIiByPSI1OCIvPjxjaXJjbGUgY3g9IjYyMSIgY3k9IjU4IiByPSI1OCIvPjxnIHN0cm9rZT0iIzBmNTY0ZCI+PHBhdGggc3Ryb2tlLXdpZHRoPSIxMDAiIGQ9Ik05MDQgMTAxIDU0MiA3MjEiLz48Y2lyY2xlIGN4PSI1MTgiIGN5PSI3NjIiIHI9IjU4Ii8+PGNpcmNsZSBjeD0iOTI5IiBjeT0iNTgiIHI9IjU4Ii8+PC9nPjwvZz48L3N2Zz4%3D)](https://github.com/curl/curl/pull/24659)
+<p align="center">
+  <a href="https://archlinux.org/donate/">
+    <img src="https://img.shields.io/badge/Arch_Linux-Supporter-green?logo=arch-linux&logoColor=1793D1" alt="Arch Linux Supporter">
+  </a>
+  <img src="https://img.shields.io/badge/Platform-Linux-FCC624?logo=linux&logoColor=black" alt="Linux">
+  <img src="https://img.shields.io/badge/Python-3.12+-3776AB?logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Git-Versioning-F05032?logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/Open_Source-Contributor-green?logo=" alt="OpenSource Contributor">
+  <a href="https://github.com/sponsors/FreyFlyy">
+    <img src="https://img.shields.io/badge/Sponsor-GitHub-ea4aaa?logo=githubsponsors" alt="Sponsor">
+  </a>
+</p>
 
 > 💎 **Non ad originem, sed ad qualitatem** *(Don't judge by the origin, judge by its quality)*
 
@@ -14,6 +20,33 @@
 Student focused on computer science, mathematics, and systems engineering, with hands-on experience developing software, managing Linux systems, analyzing network traffic, and building machine learning pipelines.
 
 I work across the stack, from system configuration and network analysis to application development, data analysis, and model evaluation. My projects emphasize practical engineering, measurable results, reliability, and a clear understanding of system behavior.
+
+## Contributions
+
+<table>
+<tr>
+  <td align="center" valign="center" width="120">
+    <a href="https://github.com/curl/curl" title="curl">
+      <img src="https://curl.se/logo/curl-logo.svg" height="64" alt="curl"/>
+    </a>
+  </td>
+  <td align="center" valign="center" width="120">
+    <a href="https://github.com/ossf/cve-bin-tool" title="cve-bin-tool">
+      <img src="https://openssf.org/wp-content/uploads/2024/02/OpenSSF_StagesBadges_sandbox.svg" height="64" alt="cve-bin-tool"/>
+    </a>
+  </td>
+  <td align="center" valign="center" width="120">
+    <a href="https://github.com/FreyFlyy/Redoubt" title="Redoubt">
+      <img src="https://raw.githubusercontent.com/FreyFlyy/Redoubt/main/packaging/redoubt.png" height="64" alt="Redoubt"/>
+    </a>
+  </td>
+</tr>
+<tr>
+  <td align="center" valign="middle" width="120">curl</td>
+  <td align="center" valign="middle" width="120">cve-bin-tool</td>
+  <td align="center" valign="middle" width="120">Redoubt</td>
+</tr>
+</table>
 
 ## Core Focus
 
