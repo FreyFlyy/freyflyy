@@ -45,7 +45,7 @@ I work across the stack, from system configuration and network analysis to appli
     <a href="https://github.com/curl/curl/pull/24659">PR #24659</a>
   </td>
   <td align="center" valign="middle" width="120">
-    <a href="https://github.com/ossf/cve-bin-tool/pull/7014">PR #7014</a>
+    <a href="https://github.com/ossf/cve-bin-tool/pull/7014">PR #7014</a><br>
     <a href="https://github.com/ossf/cve-bin-tool/pull/7105">PR #7105</a>
   </td>
 </tr>
